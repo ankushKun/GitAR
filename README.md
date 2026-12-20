@@ -195,4 +195,4 @@ This project is licensed under the GNU GPL v3.0 License - see the [LICENSE](LICE
 
 Feel free to open issues and pull requests. Both code and non code contributions are welcome 😊
 
-If you need any assistance feel free to [email me](mailto:ankush4singh@gmail.com) or ping me on [Discord @ankushkun](https://discord.gg/vFg3armSck)
+If you need any assistance feel free to [email me](mailto:gitar@ankushkun.com) or ping me on [Discord @ankushkun](https://discord.gg/vFg3armSck)
